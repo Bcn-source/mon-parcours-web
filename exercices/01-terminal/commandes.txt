@@ -1,0 +1,11 @@
+pwd -> affiche le dossier actuel
+ls -> affiche une liste de dossier et de fichier
+cd dossier -> entre dans le dossier
+cd .. -> remonte vers le dossier parent
+mkdir nom -> créer un dossier 
+ni nom -> créer un fichier
+code . -> ouvre le dossier actuel dans VS code
+clear -> nettoie l'écran du terminal
+node -v -> version de node.js
+npm -v -> version de npm
+Rename-Item ancien-nom nouveau-nom -> pour renommer
