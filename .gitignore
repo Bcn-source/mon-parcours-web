@@ -1,0 +1,6 @@
+# Fichiers système / éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
+.env
