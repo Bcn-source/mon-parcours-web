@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medias</title>
+</head>
+<body>
+    <header>
+        <h1>Mes réalisation en démo: </h1>
+        <nav>
+            <ul>
+                <li><a href="#galerie">Galerie</a></li>
+                <li><a href="#presentation">Présentation</a></li>
+                <li><a href="#interets">Interets</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <main>
+
+                <section id="galerie">
+                    <figure>
+                        <picture>
+                            <source
+                            srcset="https://picsum.photos/id/1/800/500.webp"
+                            type="image/webp"
+                            />
+                            <source 
+                            srcset="https://picsum.photos/id/1/800/500.jpg"
+                            type="image/jpeg"
+                            />
+                            <img
+                            src="https://picsum.photos/id/1/800/500.jpg" 
+                            alt="Image de portfolio déjà fait (démo)"
+                            width="800"
+                            height="500"
+                            loading="lazy"
+                            />
+                        </picture>
+                        <figcaption>Illustration de la présentation de projets web</figcaption>
+                    </figure>
+                </section>
+
+                <section id="presentation">
+                    <video 
+                    controls
+                    width="640"
+                    height="360"
+                    poster="https://placehold.co/640x360?text=Apercu+video"
+                    preload="metadata"
+                    >
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+                        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
+                    </video>
+                    <p>Une courte vidéo de démonstration illustrative</p>
+                </section>
+                    
+                <section id="interets">
+                    <h2>Domaine d'intérêt et écoute</h2>
+                    <label for="domaine-interets">Domaine d'intérêt: </label>
+                    <input type="text" name="domaine-interets" id="domaine-interets" list="liste-interets">
+                    <datalist id="liste-interets">
+                        <option value="Front-End"></option>
+                        <option value="Back-End"></option>
+                        <option value="UI Design"></option>
+                        <option value="DevOps"></option>
+                    </datalist>
+
+                    <h3>Audio d'ambiance</h3>
+                    <audio controls preload="none">
+                        <source
+                        src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
+                        type="audio/mpeg"
+                        />
+                        Votre navigateur ne prend pas en charge l'audio.
+                    </audio>
+
+                </section>
+
+                <section id="faq">
+
+                    <h2>Questions fréquentes</h2>
+
+                    <details open>
+                        <summary>Quelles technologies utilises-tu ?</summary>
+                        <p>J'apprends HTML, CSS, JavaScript, puis React et Node.js pour le back-end.</p>
+                    </details>
+
+                    <details>
+                        <summary>Comment te contacter ?</summary>
+                        <p>Vous pouvez me contacter via GitHub ou par le formulaire de contact.</p>
+                    </details>
+
+                    <details>
+                        <summary>Es-tu disponible pour des projets ?</summary>
+                        <p>Oui, je suis motivé pour travailler sur des projets concrets et progresser.</p>
+                    </details>
+
+                </section>
+
+            </main>
+        </nav>
+    </header>
+</body>
+</html>
