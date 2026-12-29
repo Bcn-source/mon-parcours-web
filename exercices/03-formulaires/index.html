@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +11,7 @@
     <label for="nom">Entrez votre nom : </label><br>
     <input type="text" name="nom" id="nom" required minlength="2" autocomplete="name"><br>
     <label for="prenom">Entrez votre prénom : </label><br>
-    <input type="text" name="prenom" id="prenom" required minlength="2" autocomplete="additional-name"><br>
+    <input type="text" name="prenom" id="prenom" required minlength="2" autocomplete="given-name"><br>
     <label for="email">Entrez votre Email : </label><br>
     <input type="email" name="email" id="email" required autocomplete="email"><br>
     <label for="sujet">Votre sujet : </label><br>
@@ -24,21 +24,21 @@
     <fieldset>
         <legend>Types de projets: </legend>
         <label for="landing-page">Landing Page</label>
-        <input type="radio" name="type-projet" id="landing-page">
+        <input type="radio" name="type-projet" id="landing-page" value="landing-page">
         <label for="portfolio">Portfolio</label>
-        <input type="radio" name="type-projet" id="portfolio">
+        <input type="radio" name="type-projet" id="portfolio" value="portfolio">
         <label for="application-web">Application WEB</label>
-        <input type="radio" name="type-projet" id="application-web">
+        <input type="radio" name="type-projet" id="application-web" value="application-web">
     </fieldset><br>
     <label for="message">Un message : </label><br>
     <textarea name="message" id="message" required minlength="10" rows="6" ></textarea><br>
-    <label for="consentement">J'accepte d'être recontacter par mail: </label>
+    <label for="consentement">J'accepte d'être recontacté par mail: </label>
     <input type="checkbox" name="consentement" id="consentement" required><br>
     <button type="submit">Envoyer le message</button>
     </form>
     <details>
-        <summary>Pourquoi ces information ?</summary>
-        <p>Pour pouvoir trier vos demander le plus précisement possible</p>
+        <summary>Pourquoi ces informations ?</summary>
+        <p>Une description d’au moins 10 caractères permet de comprendre ta demande avant de te répondre. </p>
     </details>
 </body>
 </html>
