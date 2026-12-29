@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de contact</title>
+</head>
+<body>
+    <h1>Me contacter: </h1>
+    <form action="/contact" method="post">
+    <label for="nom">Entrez votre nom : </label><br>
+    <input type="text" name="nom" id="nom" required minlength="2" autocomplete="name"><br>
+    <label for="prenom">Entrez votre prénom : </label><br>
+    <input type="text" name="prenom" id="prenom" required minlength="2" autocomplete="additional-name"><br>
+    <label for="email">Entrez votre Email : </label><br>
+    <input type="email" name="email" id="email" required autocomplete="email"><br>
+    <label for="sujet">Votre sujet : </label><br>
+    <select name="sujet" id="sujet" required>
+        <option value="">--Choisissez votre sujet--</option>
+        <option value="devis">Devis</option>
+        <option value="question">Question</option>
+        <option value="autre">Autre</option>
+    </select><br>
+    <fieldset>
+        <legend>Types de projets: </legend>
+        <label for="landing-page">Landing Page</label>
+        <input type="radio" name="type-projet" id="landing-page">
+        <label for="portfolio">Portfolio</label>
+        <input type="radio" name="type-projet" id="portfolio">
+        <label for="application-web">Application WEB</label>
+        <input type="radio" name="type-projet" id="application-web">
+    </fieldset><br>
+    <label for="message">Un message : </label><br>
+    <textarea name="message" id="message" required minlength="10" rows="6" ></textarea><br>
+    <label for="consentement">J'accepte d'être recontacter par mail: </label>
+    <input type="checkbox" name="consentement" id="consentement" required><br>
+    <button type="submit">Envoyer le message</button>
+    </form>
+    <details>
+        <summary>Pourquoi ces information ?</summary>
+        <p>Pour pouvoir trier vos demander le plus précisement possible</p>
+    </details>
+</body>
+</html>
